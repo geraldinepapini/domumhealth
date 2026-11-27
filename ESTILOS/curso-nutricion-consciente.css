@@ -221,6 +221,13 @@ nav ul li a:hover {
 }
 
 /* TESTIMONIOS */
+.intro-testimonios {
+  text-align: center;
+  font-style: italic;
+  color: #7a6d62;
+  margin-bottom: 25px;
+}
+
 .testimonios-banner {
   background-color: #f3ebe8;
   padding: 50px 25px;
