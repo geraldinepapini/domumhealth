@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Curso completo de vitaminas: funciones, alimentos y usos | Domum Health</title>
+  <meta
+    name="description"
+    content="Aprende qué hacen las vitaminas, dónde encontrarlas, cómo leer etiquetas y cuándo usar suplementos de forma clara y práctica."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      --bg-page: #f7faf7;
+      --bg-surface: #ffffff;
+      --bg-soft: #ecf4ee;
+      --bg-accent-soft: #fdf6e7;
+      --text-main: #1b2a22;
+      --text-muted: #4f6358;
+      --primary: #2d6a4f;
+      --primary-hover: #1f4d39;
+      --accent: #d98a2b;
+      --border: #d8e5dc;
+      --shadow: 0 12px 30px rgba(27, 42, 34, 0.06);
+      --radius-lg: 20px;
+      --radius-md: 14px;
+      --radius-sm: 10px;
+      --max-w: 1080px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(247, 250, 247, 0.92);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 72px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.1;
+    }
+
+    .brand-name {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--primary);
+      letter-spacing: -0.01em;
+    }
+
+    .brand-tag {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+    }
+
+    .nav-links a:hover {
+      color: var(--primary);
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.96rem;
+      transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+      cursor: pointer;
+      border: none;
+    }
+
+    .btn:hover {
+      transform: translateY(-1px);
+    }
+
+    .btn-primary {
+      background-color: var(--primary);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(45, 106, 79, 0.2);
+    }
+
+    .btn-primary:hover {
+      background-color: var(--primary-hover);
+    }
+
+    .btn-secondary {
+      background-color: var(--bg-surface);
+      color: var(--primary);
+      border: 1.5px solid var(--border);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--bg-soft);
+    }
+
+    /* Hero */
+    .hero {
+      padding: 64px 0 56px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--bg-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 7px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(2.05rem, 4vw, 3rem);
+      line-height: 1.15;
+      color: var(--text-main);
+      margin-bottom: 18px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-lead {
+      font-size: 1.08rem;
+      color: var(--text-muted);
+      margin-bottom: 28px;
+      max-width: 58ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+
+    .hero-meta span strong {
+      color: var(--text-main);
+    }
+
+    .hero-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .photo-frame {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: linear-gradient(135deg, #dcebe1 0%, #f5ebd6 100%);
+      border: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+
+    .photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .hero-card-caption {
+      padding: 0 6px 6px;
+    }
+
+    .hero-card-caption small {
+      display: block;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.74rem;
+      margin-bottom: 4px;
+    }
+
+    .hero-card-caption h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.25rem;
+      line-height: 1.25;
+      margin-bottom: 14px;
+    }
+
+    .mini-list {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      font-size: 0.93rem;
+      color: var(--text-muted);
+    }
+
+    .mini-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background-color: var(--accent);
+      margin-top: 8px;
+      flex-shrink: 0;
+    }
+
+    /* Sections */
+    section {
+      padding: 64px 0;
+    }
+
+    .section-header {
+      max-width: 680px;
+      margin-bottom: 36px;
+    }
+
+    .eyebrow {
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    h2.section-title {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(1.6rem, 3vw, 2.25rem);
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .section-desc {
+      color: var(--text-muted);
+      font-size: 1rem;
+    }
+
+    /* Grid cards */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 24px;
+    }
+
+    .card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: 0 6px 18px rgba(27, 42, 34, 0.04);
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      margin-bottom: 10px;
+      color: var(--text-main);
+    }
+
+    .card p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+    }
+
+    /* Audience split */
+    .audience-box {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px;
+    }
+
+    .audience-box.fit {
+      border-top: 4px solid var(--primary);
+    }
+
+    .audience-box.nofit {
+      background-color: var(--bg-accent-soft);
+      border-color: #edd7b0;
+      border-top: 4px solid var(--accent);
+    }
+
+    .audience-box h3 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.3rem;
+      margin-bottom: 14px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 24px;
+      color: var(--text-muted);
+      font-size: 0.96rem;
+    }
+
+    .check-list li::before {
+      content: "•";
+      position: absolute;
+      left: 6px;
+      top: -1px;
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 1.2rem;
+    }
+
+    .audience-box.nofit .check-list li::before {
+      color: var(--accent);
+    }
+
+    /* Instructor */
+    .instructor-panel {
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px;
+      display: grid;
+      grid-template-columns: 260px 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .instructor-photo {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      background: linear-gradient(145deg, #cfe3d5 0%, #e9f2ec 100%);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .instructor-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .instructor-content {
+      display: grid;
+      gap: 14px;
+    }
+
+    .instructor-content h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.7rem;
+    }
+
+    .instructor-content p {
+      color: var(--text-muted);
+      max-width: 68ch;
+    }
+
+    .disclaimer {
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      background: var(--bg-surface);
+      padding: 14px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      max-width: 68ch;
+    }
+
+    /* CTA Banner */
+    .cta-banner {
+      background: linear-gradient(135deg, #1f4d39 0%, #2d6a4f 100%);
+      color: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 44px 36px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .cta-banner h2 {
+      font-family: "Fraunces", Georgia, serif;
+      font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+      margin-bottom: 8px;
+    }
+
+    .cta-banner p {
+      opacity: 0.92;
+      max-width: 54ch;
+    }
+
+    .cta-banner .btn-primary {
+      background-color: #ffffff;
+      color: var(--primary);
+      box-shadow: none;
+    }
+
+    .cta-banner .btn-primary:hover {
+      background-color: #ecf4ee;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      color: var(--text-muted);
+      font-size: 0.9rem;
+    }
+
+    .footer-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero-grid,
+      .grid-3,
+      .grid-2,
+      .instructor-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .instructor-photo {
+        max-width: 280px;
+        margin: 0 auto;
+      }
+
+      .nav-links {
+        display: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">
+        <span class="brand-name">Domum Health</span>
+        <span class="brand-tag">Educación y bienestar cotidiano</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#aprenderas">Qué aprenderás</a>
+        <a href="#para-quien">Para quién es</a>
+        <a href="#instructora">Sobre mí</a>
+      </nav>
+      <a
+        href="https://www.udemy.com/course/que-sabes-de-vitaminas-aprende-que-necesita-tu-cuerpo/?referralCode=7F527FC7B04F74E5CA82"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+      >
+        Ir al curso en Udemy
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="badge">Curso online en Udemy · Nivel inicial</span>
+          <h1>Curso completo de vitaminas: funciones, alimentos y usos</h1>
+          <p class="hero-lead">
+            Aprende qué hacen las vitaminas, dónde encontrarlas, cómo leer etiquetas y cuándo
+            usar suplementos de forma clara, ordenada y aplicada a tu vida cotidiana, sin
+            tecnicismos innecesarios.
+          </p>
+          <div class="hero-actions">
+            <a
+              href="https://www.udemy.com/course/que-sabes-de-vitaminas-aprende-que-necesita-tu-cuerpo/?referralCode=7F527FC7B04F74E5CA82"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Inscribirme en Udemy
+            </a>
+            <a href="#aprenderas" class="btn btn-secondary">Ver qué incluye</a>
+          </div>
+          <div class="hero-meta">
+            <span><strong>2 h 27 min</strong> de video a tu ritmo</span>
+            <span><strong>Sin requisitos</strong> previos</span>
+            <span><strong>Ejercicios</strong> prácticos cotidianos</span>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Resumen visual del curso">
+          <div class="photo-frame">
+            <img
+              src="img/vitamina-a_5af56e545c6c3_5.jpg"
+              alt="Alimentos frescos y cotidianos vinculados al aporte de vitaminas en la dieta diaria"
+            />
+          </div>
+          <div class="hero-card-caption">
+            <small>Enfoque práctico</small>
+            <h2>De la etiqueta del súper a tus decisiones diarias</h2>
+            <ul class="mini-list">
+              <li>
+                <span class="dot"></span>
+                <span>Diferencia vitaminas hidrosolubles y liposolubles sin enredos.</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <span>Revisa alimentos fortificados, enriquecidos y suplementos con criterio.</span>
+              </li>
+              <li>
+                <span class="dot"></span>
+                <span>Aplica lo aprendido revisando productos reales y precauciones frecuentes.</span>
+              </li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Qué aprenderás -->
+    <section id="aprenderas">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Contenido del programa</div>
+          <h2 class="section-title">¿Qué vas a encontrar en este curso?</h2>
+          <p class="section-desc">
+            Un recorrido estructurado para entender el rol real de las vitaminas en la alimentación
+            diaria, con cuestionarios de repaso y consignas simples.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card">
+            <h3>Fundamentos de las vitaminas</h3>
+            <p>
+              Qué son, cómo se clasifican (hidrosolubles y liposolubles), cómo se absorben y qué
+              factores influyen en su aprovechamiento.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Recorrido vitamina por vitamina</h3>
+            <p>
+              Funciones generales, fuentes alimentarias habituales y riesgos por deficiencia o
+              exceso en vitaminas como A, complejo B, C, D, E y K.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Alimentos y suplementos</h3>
+            <p>
+              Cómo diferenciar alimentos fortificados, enriquecidos y suplementos, y qué mirar antes
+              de sumar un suplemento a tu rutina.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Lectura de etiquetas</h3>
+            <p>
+              Ejercicios prácticos para analizar envases del mercado, detectar fuentes reales y
+              conectar la teoría con lo que compras.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Precauciones cotidianas</h3>
+            <p>
+              Atención a interacciones frecuentes en la vida diaria, como el vínculo entre la
+              vitamina K y los anticoagulantes.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>Repaso a tu propio ritmo</h3>
+            <p>
+              Cuestionarios por bloque y actividades prácticas diseñadas para fijar ideas clave sin
+              exigir formación previa.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Para quién es -->
+    <section id="para-quien">
+      <div class="container">
+        <div class="section-header">
+          <div class="eyebrow">Expectativas claras</div>
+          <h2 class="section-title">¿Este curso es para ti?</h2>
+          <p class="section-desc">
+            Está pensado como una base introductoria y práctica para el día a día.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="audience-box fit">
+            <h3>Sí es ideal si...</h3>
+            <ul class="check-list">
+              <li>
+                Quieres mejorar tu cultura nutricional y entender qué aportan las vitaminas en tu
+                alimentación diaria.
+              </li>
+              <li>
+                Tienes dudas sobre cuándo conviene o no recurrir a suplementos o alimentos
+                fortificados.
+              </li>
+              <li>
+                Eres estudiante inicial de carreras afines, entrenador o trabajas en comercios de
+                alimentos o dietéticas y buscas orden y claridad.
+              </li>
+              <li>
+                No tienes base previa en química o nutrición y prefieres explicaciones directas.
+              </li>
+            </ul>
+          </div>
+
+          <div class="audience-box nofit">
+            <h3>No es el curso indicado si...</h3>
+            <ul class="check-list">
+              <li>
+                Eres profesional de la salud o estudiante avanzado y buscas rutas metabólicas
+                profundas o bioquímica clínica avanzada.
+              </li>
+              <li>
+                Necesitas protocolos médicos, diagnóstico o planes nutricionales personalizados.
+              </li>
+              <li>
+                Buscas un enfoque farmacológico o de especialidad clínica de posgrado.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sobre mí -->
+    <section id="instructora">
+      <div class="container">
+        <div class="instructor-panel">
+          <div class="instructor-photo">
+            <img
+              src="img/imagen bioqui mejorada.jpeg"
+              alt="Retrato de Geraldine Papini, instructora del curso"
+            />
+          </div>
+          <div class="instructor-content">
+            <div class="eyebrow">Sobre la instructora</div>
+            <h2>Geraldine Papini</h2>
+            <p>
+              Soy licenciada en Bioquímica y creadora de proyectos educativos y de bienestar
+              vinculados a la alimentación cotidiana y la vida en el hogar. Durante años trabajé en
+              el ámbito bioquímico y de laboratorio, una etapa que me dio una base sólida para
+              comprender cómo funcionan los nutrientes en el organismo y por qué importa informarse
+              bien.
+            </p>
+            <p>
+              En este curso enfoco mi trabajo en traducir conceptos que suelen verse complejos a un
+              lenguaje claro, práctico y accesible para cualquier persona, conectando la información
+              con los alimentos y etiquetas que ves todos los días.
+            </p>
+            <div class="disclaimer">
+              <strong>Nota:</strong> Este curso tiene fines educativos e informativos y no sustituye
+              el asesoramiento médico o nutricional personalizado.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Final -->
+    <section>
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Empieza a entender las vitaminas en tu día a día</h2>
+            <p>
+              Accede al temario completo, los videos y las actividades prácticas directamente en
+              Udemy.
+            </p>
+          </div>
+          <a
+            href="https://www.udemy.com/course/que-sabes-de-vitaminas-aprende-que-necesita-tu-cuerpo/?referralCode=7F527FC7B04F74E5CA82"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+          >
+            Ver curso en Udemy
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-wrap">
+      <span>Domum Health · Curso completo de vitaminas: funciones, alimentos y usos</span>
+      <a href="https://www.domumhealth.com.ar">www.domumhealth.com.ar</a>
+    </div>
+  </footer>
+</body>
+</html>
